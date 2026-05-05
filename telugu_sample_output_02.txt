@@ -1,0 +1,18 @@
+CONSOLE output:
+--- Tool 1: Processing Audio ---
+--- Tool 2: Classifying Intent ---
+--- Tool 3: Validating Context ---
+--- Tool 4 & 5: Escalation & Registry ---
+INFO:     127.0.0.1:57994 - "POST /submit_grievance HTTP/1.1" 200 OK
+(.venv) PS C:\Users\AIFA USER 88\github_projects\all_week_projects\Telugu_citizen_grievance_bot> 
+
+
+
+json output:
+{
+  "transcription": " HELLO ANDI, Mahavidhilo Water Leakejwundi Vantayin Chudandi Antvarga Ikadiki Rendi",
+  "department": "Water Supply",
+  "status": "assigned",
+  "assignment": "Saritha V.",
+  "bot_response": "Assigned to Saritha V. (Assistant Engineer (HMWSSB))"
+}

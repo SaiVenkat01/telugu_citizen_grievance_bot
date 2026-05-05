@@ -1,0 +1,12 @@
+{
+  "transcription": " Hello Andhi, Ma Vithilo Water Leakej Vundi Vintain Chudandi and Tvargha Ikadiki Rendi",
+  "analysis": {
+    "department": "Water Supply",
+    "severity": "High",
+    "summary": "Water leakage reported in a residential area, causing concern for residents."
+  },
+  "routing": {
+    "status": "Assigned",
+    "assigned_to": "Saritha V."
+  }
+}
